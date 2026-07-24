@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Trained models (too large for GitHub)
+*.pkl
+*.pth
+*.h5
+*.onnx
+
+# Data (download separately)
+data/FGNET/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
